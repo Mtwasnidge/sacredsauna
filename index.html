@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zephyr Land and Sea Ventures</title>
+<meta name="description" content="Zephyr Land and Sea Ventures — a Squamish family of businesses. Zephyr Sailing School and Zephyr Construction.">
+<link rel="stylesheet" href="css/fonts.css">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Inter",system-ui,sans-serif;background:#0f2135;color:#fff;min-height:100vh;display:flex;flex-direction:column}
+  a{text-decoration:none;color:inherit}
+  img{display:block;max-width:100%}
+  .hub-head{text-align:center;padding:64px 24px 30px}
+  .hub-head .kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+  .hub-head h1{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(32px,5vw,52px);letter-spacing:.02em;margin:18px 0 10px}
+  .hub-head p{color:rgba(255,255,255,.75);max-width:560px;margin:0 auto;font-size:16px}
+  .split{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .panel{position:relative;min-height:56vh;display:flex;align-items:flex-end;padding:44px;background-size:cover;background-position:center;overflow:hidden;transition:flex .3s}
+  .panel::before{content:"";position:absolute;inset:0;transition:background .3s}
+  .panel--sailing::before{background:linear-gradient(0deg,rgba(9,26,43,.9),rgba(9,26,43,.35))}
+  .panel--construction::before{background:linear-gradient(0deg,rgba(20,26,13,.9),rgba(20,26,13,.35))}
+  .panel:hover::before{filter:brightness(1.15)}
+  .panel__inner{position:relative;z-index:2}
+  .panel__name{font-family:"Newsreader",serif;font-size:30px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+  .panel__sub{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:6px}
+  .panel__desc{margin:16px 0 22px;color:rgba(255,255,255,.85);max-width:38ch;font-size:15px}
+  .panel__cta{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:#fff;color:#12283f;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  .panel--construction .panel__cta{color:#2c3421}
+  .hub-foot{text-align:center;padding:22px;font-size:12px;color:rgba(255,255,255,.5)}
+  @media (max-width:760px){.split{grid-template-columns:1fr}.panel{min-height:44vh}}
+</style>
+</head>
+<body>
+  <header class="hub-head">
+    <p class="kicker">Squamish, British Columbia</p>
+    <h1>Zephyr Land and Sea Ventures</h1>
+    <p>A family of Squamish businesses built on local roots, adventure, and respect for the coast we call home.</p>
+  </header>
+
+  <main class="split">
+    <a class="panel panel--sailing" href="sailing.html" style="background-image:url('assets/sailing/images/hero_sailboat_clean_visible_crop.png')">
+      <div class="panel__inner">
+        <div class="panel__name">Zephyr</div>
+        <div class="panel__sub">Sailing School</div>
+        <p class="panel__desc">Learn to sail where the mountains meet the sea. Lessons, youth programs, and eco-minded adventures on Howe Sound.</p>
+        <span class="panel__cta">Visit Sailing School &rarr;</span>
+      </div>
+    </a>
+    <a class="panel panel--construction" href="construction.html" style="background-image:url('assets/construction/images/hero_house_clean_visible_crop.png')">
+      <div class="panel__inner">
+        <div class="panel__name">Zephyr</div>
+        <div class="panel__sub">Construction</div>
+        <p class="panel__desc">Built for the coast, rooted in Squamish. Sustainable homes, renovations, and outdoor living spaces.</p>
+        <span class="panel__cta">Visit Construction &rarr;</span>
+      </div>
+    </a>
+  </main>
+
+  <footer class="hub-foot">&copy; 2024 Zephyr Land and Sea Ventures. All rights reserved.</footer>
+</body>
+</html>
